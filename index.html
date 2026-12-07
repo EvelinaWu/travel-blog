@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enn on the way</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="header"></header>
+<main>
+  <div class="hero">
+    <h1>Enn on the way</h1>
+    <p>紀錄旅行軌跡</p>
+  </div>
+   <section>
+    <h2>旅途精選影像</h2>
+    <p class="sub">用照片快速感受每個城市的氣味</p>
+    <div class="carousel" id="homeCarousel" aria-label="旅遊照片輪播">
+      <button class="carousel-btn prev" id="carouselPrev" aria-label="上一張">‹</button>
+      <div class="carousel-track" id="carouselTrack"></div>
+      <button class="carousel-btn next" id="carouselNext" aria-label="下一張">›</button>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+  <section>
+    <h2>準備來場什麼樣的旅行？</h2>
+    <p class="sub">點一下，立刻抽出今天最適合你的旅遊模式</p>
+    <div class="trip-picker" id="tripPicker">
+      <div class="trip-options" role="group" aria-label="選擇旅行類型">
+        <button class="trip-option" data-type="city" type="button"><span>🏙️</span>城市探索</button>
+        <button class="trip-option" data-type="healing" type="button"><span>🌿</span>療癒身心</button>
+        <button class="trip-option" data-type="food" type="button"><span>🍽️</span>美食體驗</button>
+      </div>
+      <div class="trip-result" id="tripResult" aria-live="polite">
+        <p class="result-title">按下任一按鈕，啟動你的旅行雷達</p>
+        <p class="result-copy">今天想逛街景、放空，還是直接用味蕾開啟行程？</p>
+        <a class="pill result-link" id="tripResultLink" href="city.html">先看城市探索</a>
+      </div>
+    </div>
+  </section>
+  
+  <section>
+    <h2>依地區瀏覽</h2>
+    <p class="sub">國內或國外，你想去哪裡？</p>
+    <div class="btn-row">
+      <a class="big-btn" href="domestic.html"><span class="em">🇹🇼</span><b>國內旅行</b><small>台南、台東、金門</small></a>
+      <a class="big-btn" href="overseas.html"><span class="em">✈️</span><b>國外旅行</b><small>日本、韓國、義大利、哥本哈根、巴黎、里斯本、瑞士</small></a>
+    </div>
+  </section>
+ 
+</main>
+<footer id="footer"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>renderHeader(); initHomeCarousel(); initTripPicker();</script>
+</body>
+</html>
